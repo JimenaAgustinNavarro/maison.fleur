@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-surface: #fff8f5;
+  --color-surface-dim: #f5d4bd;
+  --color-surface-bright: #fff8f5;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fff1e9;
+  --color-surface-container: #ffeadd;
+  --color-surface-container-high: #ffe3d0;
+  --color-surface-container-highest: #fedcc5;
+
+  --color-background: #fff8f5;
+  --color-on-background: #29180a;
+  --color-on-surface: #29180a;
+  --color-on-surface-variant: #414942;
+
+  --color-inverse-surface: #402c1d;
+  --color-inverse-on-surface: #ffede3;
+
+  --color-outline: #717971;
+  --color-outline-variant: #c0c9c0;
+
+  --color-primary: #215336;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #3a6b4c;
+  --color-on-primary-container: #b4e9c2;
+  --color-primary-fixed: #b9efc8;
+
+  --color-secondary: #8c4b55;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fdabb5;
+  --color-secondary-fixed: #ffd9dd;
+  --color-on-secondary-fixed: #390914;
+  --color-on-secondary-fixed-variant: #70343e;
+
+  --color-tertiary: #584637;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed: #f9ddc9;
+  --color-tertiary-fixed-dim: #dcc2ae;
+
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+}
