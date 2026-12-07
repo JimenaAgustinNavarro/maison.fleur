@@ -9,7 +9,7 @@ export default function HomePage() {
   const whatsappUrl = buildWhatsAppUrl();
 
   return (
-    <main className="min-h-screen bg-surface text-on-surface flex items-center justify-center px-6 py-16">
+    <div className="min-h-[calc(100vh-4rem)] md:min-h-[calc(100vh-5rem)] bg-surface text-on-surface flex items-center justify-center px-6 py-16">
       <section className="w-full max-w-xl rounded-2xl bg-surface-container-low border border-outline-variant p-8 sm:p-10 text-center space-y-6">
         <span className="inline-block rounded-full bg-secondary-fixed text-on-secondary-fixed px-4 py-1 text-xs font-semibold tracking-wide uppercase">
           Atelier Chenille &amp; Petals
@@ -51,6 +51,6 @@ export default function HomePage() {
           </a>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

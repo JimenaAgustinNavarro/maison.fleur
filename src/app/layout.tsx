@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
+import { Footer } from "@/components/layout/Footer";
+import { Navbar } from "@/components/layout/Navbar";
+import { WhatsAppFab } from "@/components/layout/WhatsAppFab";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -33,8 +36,11 @@ export default function RootLayout({
       lang="es"
       className={`${playfair.variable} ${jakarta.variable} scroll-smooth`}
     >
-      <body className="bg-surface text-on-surface font-sans antialiased">
-        {children}
+      <body className="bg-surface text-on-surface font-sans antialiased min-h-screen flex flex-col">
+        <Navbar />
+        <main className="flex-1 pt-16 md:pt-20">{children}</main>
+        <Footer />
+        <WhatsAppFab />
       </body>
     </html>
   );
