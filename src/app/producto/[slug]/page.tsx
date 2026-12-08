@@ -5,7 +5,6 @@ import { ArrowLeft, ChevronRight } from "lucide-react";
 import { ProductDetailView } from "@/components/product/ProductDetailView";
 import { ProductTabs } from "@/components/product/ProductTabs";
 import { RelatedProducts } from "@/components/product/RelatedProducts";
-import { SITE_CONFIG } from "@/config/site";
 import { CATALOG_FILTERS } from "@/data/content";
 import { getProductBySlug, PRODUCTS } from "@/data/products";
 
@@ -27,13 +26,14 @@ export async function generateMetadata({
 
   if (!product) {
     return {
-      title: `Producto no encontrado | ${SITE_CONFIG.name}`,
-      description: SITE_CONFIG.tagline,
+      title: "Producto no encontrado",
+      description:
+        "No encontramos el arreglo floral de chenille que estás buscando.",
     };
   }
 
   return {
-    title: `${product.name} | ${SITE_CONFIG.name}`,
+    title: product.name,
     description: product.shortDescription,
   };
 }

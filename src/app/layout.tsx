@@ -20,10 +20,28 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const SITE_TITLE = "Maison Fleur | Flores eternas de chenille hechas a mano";
+const SITE_DESCRIPTION =
+  "Tienda artesanal en Perú de ramos y maceteros de flores eternas en chenille hechos a mano con amor. Pedidos directos por WhatsApp.";
+
 export const metadata: Metadata = {
-  title: "Maison Fleur | Flores eternas de chenille hechas a mano",
-  description:
-    "Tienda artesanal en Perú de ramos y maceteros de flores eternas en chenille hechos a mano con amor. Pedidos directos por WhatsApp.",
+  title: {
+    default: SITE_TITLE,
+    template: "%s | Maison Fleur",
+  },
+  description: SITE_DESCRIPTION,
+  openGraph: {
+    type: "website",
+    locale: "es_PE",
+    siteName: "Maison Fleur",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
 };
 
 export default function RootLayout({
